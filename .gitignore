@@ -1,0 +1,11 @@
+#Environment variables 
+.env
+
+ # Dependencies 
+node_modules/
+
+#Log files 
+*.log 
+
+#Temporary files 
+*.tmp 
